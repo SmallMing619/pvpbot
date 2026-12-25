@@ -1,5 +1,0 @@
-# 可以使用 /qbot 和 /bot 的世界
-worlds:
-  - world
-# true = 練習時爆炸不會炸壞原本的地形
-protect-terrain: true
