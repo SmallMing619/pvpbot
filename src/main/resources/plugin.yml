@@ -1,0 +1,10 @@
+name: PvPBot
+version: 1.11
+softdepend: [PvPDuel, FightBot]
+main: bot.BotPlugin
+api-version: '26.2'
+commands:
+  qbot: {description: "用 kit 跟機器人打", usage: "/qbot [stop]", permission: pvpbot.use}
+  bot: {description: "練習機器人", usage: "/bot [stop]", permission: pvpbot.use}
+permissions:
+  pvpbot.use: {default: op}
