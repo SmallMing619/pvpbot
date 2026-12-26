@@ -1,0 +1,8 @@
+# 可以使用 /qbot（到 PvPDuel 競技場打機器人）的世界
+qbot-worlds:
+  - world
+# 可以使用 /bot（水晶、重生錨、舉盾練習）的世界
+practice-worlds:
+  - world
+# true = 練習時爆炸不會炸壞原本的地形
+protect-terrain: true
